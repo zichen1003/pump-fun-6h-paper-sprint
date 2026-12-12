@@ -101,7 +101,7 @@ export const DEFAULT_PARAMS: Params = {
   hotFlowSol: 16,
   hotBuyers: 4,
   warmFlowSol: 8,
-  warmBuyers: 4,
+  warmBuyers: 6,
   hotStakeSol: 0.3,
   warmStakeSol: 0.3,
   minBuySol: 0.01,

@@ -24,7 +24,7 @@ The bot speaks the `agent-fun/replay/v2` protocol on stdin/stdout (hello, batch,
 
 ## Backtest
 
-On the kit's dev window (24h of pump.fun chain data, Nov 2026) the strategy nets about **+0.25 SOL** on 10 SOL of paper capital across ~135 coins, with max drawdown ~3% — versus −0.48 SOL for the kit's sniper pilot, −3.9 SOL for its reversion pilot and −9.4 SOL for its momentum pilot on the same window. Scores are dev-window only; the final runs on a fresh 6h window.
+On the kit's dev window (24h of pump.fun chain data, Nov 2026) the strategy nets about **+0.29 SOL** on 10 SOL of paper capital across ~120 coins, with max drawdown ~3% — versus −0.48 SOL for the kit's sniper pilot, −3.9 SOL for its reversion pilot and −9.4 SOL for its momentum pilot on the same window. Scores are dev-window only; the final runs on a fresh 6h window.
 
 ---
 
